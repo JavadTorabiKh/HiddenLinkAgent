@@ -67,9 +67,9 @@ python benchmark/evaluate.py
 Expected output:
 
 ```
-Paths found : 2
-Runtime     : 3.41 ms
-Peak memory : 182.6 KB
+Paths found : 4
+Runtime     : 9.49 ms
+Peak memory : 62.9 KB
 ```
 
 ---
